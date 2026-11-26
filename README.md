@@ -1,2 +1,2 @@
-# F-sica-i-Filosofia-Entrella-ats-universalment-per-la-qu-ntica
+# Física-i-Filosofia-Entrellaçats-universalment-per-la-quàntica
 Treball de recerca

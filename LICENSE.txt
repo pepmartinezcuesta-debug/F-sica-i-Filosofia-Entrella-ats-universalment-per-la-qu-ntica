@@ -1,0 +1,7 @@
+Copyright © 2026 Pep Cuesta i Martínez.
+
+All Rights Reserved — Tots els drets reservats.
+
+El contingut original d'aquest repositori, incloent-hi el codi font en LaTeX, els textos, les figures, les imatges i el material experimental del qual soc autor, està protegit pels drets d'autor.
+
+No s'autoritza la reproducció, modificació, reutilització, distribució, publicació ni explotació, total o parcial, amb finalitats comercials o no comercials, sense l'autorització expressa i escrita de l'autor, sens perjudici de les excepcions legalment aplicables i de les condicions d'ús de GitHub.
